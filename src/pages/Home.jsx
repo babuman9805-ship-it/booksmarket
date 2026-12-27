@@ -12,7 +12,7 @@ function Home() {
 
     const editorsPicks = books.filter((book) =>
         [1, 3, 5, 8].includes(book.id)
-    );
+    );  
 
    
     const trendingBooks = books.filter((book) =>
