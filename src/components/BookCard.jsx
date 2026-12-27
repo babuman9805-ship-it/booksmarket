@@ -6,9 +6,8 @@ import { useLibrary } from '../context/LibraryContext';
 import './BookCard.css';
 
 function BookCard({ book }) {
-  console.log('BookCard rendered:', book.title);
-
   const { savedBooks, toggleBook } = useLibrary();
+
   const isSaved = savedBooks.some(
     (item) => item.id === book.id
   );
@@ -29,10 +28,17 @@ function BookCard({ book }) {
         <div className="book-title-row">
           <h3>{book.title}</h3>
 
-          onClick={() => {
-  console.log('Bookmark clicked:', book);
-  toggleBook(book);
-}}
+          <button
+            className={`bookmark-btn ${isSaved ? 'saved' : ''}`}
+            onClick={() => toggleBook(book)}
+            aria-label={isSaved ? 'Remove bookmark' : 'Save book'}
+            title={isSaved ? 'Remove from library' : 'Add to library'}
+          >
+            <Bookmark
+              size={17}
+              fill={isSaved ? 'currentColor' : 'none'}
+            />
+          </button>
         </div>
 
         <p className="book-author">{book.author}</p>
