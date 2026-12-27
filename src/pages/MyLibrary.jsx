@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Bookmark } from 'lucide-react';
 
 import { useLibrary } from '../context/LibraryContext';
-import BookCard from '../components/Bookcard';
+import BookCard from '../components/BookCard';
 
 import './MyLibrary.css';
 

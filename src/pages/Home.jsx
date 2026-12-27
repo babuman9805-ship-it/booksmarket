@@ -1,7 +1,7 @@
 import BookOfTheDay from '../components/BookOfTheDay';
 import CategorySection from '../components/CategorySection';
 import Hero from '../components/Hero';
-import BookRow from '../components/Bookrow';
+import BookRow from '../components/BookRow';
 import books from '../data/book';
 import ContinueReading from '../components/ContinueReading';
 import './Home.css';

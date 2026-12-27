@@ -3,7 +3,7 @@ import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search } from 'lucide-react';
 
-import BookCard from '../components/Bookcard';
+import BookCard from '../components/BookCard';
 import books from '../data/book';
 
 import './Explore.css';
