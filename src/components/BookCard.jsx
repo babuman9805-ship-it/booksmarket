@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Star, Bookmark } from 'lucide-react';
 
 import { useLibrary } from '../context/LibraryContext';
-import './BookCard.css';
+import './Bookcard.css';
 
 function BookCard({ book }) {
   const { savedBooks, toggleBook } = useLibrary();

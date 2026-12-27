@@ -2,7 +2,7 @@
 import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 
-import BookCard from './BookCard';
+import BookCard from './Bookcard';
 import './BookRow.css';
 
 function BookRow({ title, books, link = '/explore' }) {
