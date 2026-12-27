@@ -1,0 +1,42 @@
+
+.home-page {
+  min-height: 100vh;
+  padding-bottom: 50px;
+  background: #081A13;
+}
+
+.home-content {
+  width: 100%;
+  overflow: hidden;
+}
+
+.home-section {
+  margin-top: 10px;
+}
+
+.home-welcome {
+  padding: 35px 6% 10px;
+}
+
+.home-welcome h2 {
+  font-size: 25px;
+  font-weight: 800;
+  color: #ECFDF5;
+  margin-bottom: 8px;
+}
+
+.home-welcome p {
+  color: #A7BDB1;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .home-welcome {
+    padding: 25px 5% 5px;
+  }
+
+  .home-welcome h2 {
+    font-size: 21px;
+  }
+}

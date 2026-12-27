@@ -1,0 +1,130 @@
+
+.explore-page {
+  min-height: 100vh;
+  padding: 45px 6% 70px;
+  background: #081A13;
+}
+
+.explore-header {
+  margin-bottom: 30px;
+}
+
+.explore-header h1 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #ECFDF5;
+}
+
+.explore-header p {
+  color: #A7BDB1;
+  font-size: 14px;
+}
+
+.explore-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.explore-search {
+  flex: 1;
+  min-width: 220px;
+  position: relative;
+}
+
+.explore-search input {
+  width: 100%;
+  height: 46px;
+  padding: 0 15px 0 43px;
+  border: 1px solid #244637;
+  border-radius: 7px;
+  background: #0D2119;
+  color: #ECFDF5;
+  outline: none;
+  font-size: 14px;
+}
+
+.explore-search input:focus {
+  border-color: #34D399;
+}
+
+.explore-search input::placeholder {
+  color: #82958A;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  color: #A7BDB1;
+}
+
+.explore-controls select {
+  min-width: 165px;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid #244637;
+  border-radius: 7px;
+  background: #0D2119;
+  color: #ECFDF5;
+  outline: none;
+  cursor: pointer;
+}
+
+.explore-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.explore-results-header h2 {
+  font-size: 21px;
+  color: #ECFDF5;
+}
+
+.explore-results-header span {
+  color: #A7BDB1;
+  font-size: 13px;
+}
+
+.explore-book-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 30px 22px;
+}
+
+.no-books-found {
+  padding: 70px 20px;
+  text-align: center;
+  color: #A7BDB1;
+  grid-column: 1 / -1;
+}
+
+.no-books-found h3 {
+  color: #ECFDF5;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 1000px) {
+  .explore-book-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .explore-book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 15px;
+  }
+
+  .explore-page {
+    padding: 30px 5%;
+  }
+
+  .explore-header h1 {
+    font-size: 27px;
+  }
+}
